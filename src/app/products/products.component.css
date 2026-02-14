@@ -1,0 +1,70 @@
+.container{
+  margin: 1vw;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  min-width: 250px;
+  width: 20vw;
+  margin: 10px;
+  background-color: #d4e4c2d5;
+  border-radius: 15px;
+  padding: 1vw;
+  margin: 2vw;
+  text-align: center;
+}
+
+.kosar{
+font-size: 1.5vw;
+padding-right:1vw;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #666;
+}
+
+mat-card-actions{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button{
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  background-color: #A7C890;
+  color:#333;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #316445;
+  color:#333;
+}
+
+@media only screen and (max-width: 600px) {
+  .card {
+    width: 90%;
+  }
+
+  a , .kosar{
+    font-size: 5vw;
+  }
+}

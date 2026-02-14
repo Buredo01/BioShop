@@ -1,0 +1,15 @@
+<div class="product-details">
+    <div class="image-container">
+      <img [src]="product.pictureUrl" alt="Product Image">
+    </div>
+    <div class="info-container">
+      <h2>{{ product.name }}</h2>
+      <mat-divider [inset]="false"></mat-divider>
+      <p>Ár: {{ product.price | priceFormat }}</p>
+      <form action="" class="kosarba">
+        <input type="number" name="mennyiseg" id="mennyiseg" step="1" [(ngModel)]="quantity" value="1" min="1">
+        <button (click)="addToCart(product)">Kosárba</button>
+      </form>
+      <p>{{ product.description }}</p>
+    </div>
+  </div>

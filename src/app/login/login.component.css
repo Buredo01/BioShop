@@ -1,0 +1,54 @@
+.login-form {
+    width: fit-content;
+    margin: 0 auto;
+    padding:2vw 5vw;
+    background-color: #D4E4C2;
+    border-radius: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin: auto;
+    margin-top: 5vw;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group {
+    margin:20px 0;
+  }
+  
+  label {
+    display: block;
+    font-weight: bold;
+  }
+  
+  .input-group {
+    margin-bottom: 15px;
+  }
+  
+  .form-control {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #8DBEB5;
+    border-radius: 4px;
+  }
+  
+  .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    background-color: #A7C890;
+    color: #fff;
+    cursor: pointer;
+  }
+  
+  .btn:hover {
+    background-color: #2b583c; /* Gomb hover háttérszín */
+  }
+  
+  @media only screen and (max-width: 600px) {
+    p{
+      font-size: 4vw;
+    }
+  }

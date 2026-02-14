@@ -1,0 +1,77 @@
+.kep{
+    background-image: url('/assets/bg_leaves.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 9vw;
+}
+
+.container {
+    background-color: #d4e4c2d5;
+    border-radius: 15px;
+    padding:1vw;
+    display: flex;
+    max-width: 80%;
+    margin:auto;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #666;
+  }
+  
+  .button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+  }
+  
+  .button:hover {
+    background-color: #45a049;
+  }
+
+    
+@media only screen and (max-width: 600px) {
+  .container {
+    padding:1vw;
+    max-width: 100%;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+}
+  
+@media only screen and (max-width: 1500px) {
+  .kep{
+    padding: 11vw;
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .kep{
+    padding: 13vw;
+  }
+}
+
+@media only screen and (max-width: 1000px) {
+  .kep{
+    padding-top: 12vw;
+    padding-bottom: 30vw;
+  }
+}

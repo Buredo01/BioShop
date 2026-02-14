@@ -1,0 +1,97 @@
+header {
+  /*#8DBEB5 #D4E4C2 #A7C890 #F9E9B7 #2b583c*/
+    background-color: #A7C890;
+    text-align: center;
+    color:#2b583c;
+    cursor: default;
+    margin: 0;
+  }
+
+  .main-title{
+    padding: 0.1vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+  }
+
+  .logo-container{
+    width: 25%;
+  }
+
+  .logo{
+    margin: auto;
+    height: 6vw;
+    width: 6vw;
+    border-radius: 50%;
+    background-color: #D4E4C2;
+  } 
+  
+
+  .main-text{
+    width: 50%;
+  }
+  h1{
+    font-size: 3vw;
+    margin: 0;
+    padding: 0;
+    padding-top: 0.2vw;
+  }
+
+  h2{
+    font-size: 2vw;
+    margin: 0;
+    padding-bottom: 0.2vw;
+
+  }
+
+  .contact-container{
+      width: 25%;
+      font-weight: bold;
+      font-size: 1.2vw;
+  }
+
+  nav {
+    border-top: 1px solid #8DBEB5;
+    background-color: #D4E4C2;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color:#2b583c;
+  }
+  
+  nav a:hover {
+    background-color:#2b583c;
+    color:#F9E9B7;
+    cursor: pointer;
+  }
+
+  @media only screen and (max-width: 600px) {
+    h1{
+      font-size: 10vw;
+      margin: 0;
+      padding: 0;
+      padding-top: 0.2vw;
+    }
+  
+    h2{
+      font-size: 5vw;
+      margin: 0;
+      padding-bottom: 0.2vw;
+  
+    }
+    
+    .logo{
+      margin: auto;
+      height: 15vw;
+      width: 15vw;
+      border-radius: 50%;
+      background-color: #D4E4C2;
+    } 
+    .contact-container{
+      width: 25%;
+      font-weight: bold;
+      font-size: 3vw;
+    }
+  }

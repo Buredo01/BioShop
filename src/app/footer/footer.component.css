@@ -1,0 +1,17 @@
+p {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: #A7C890;
+    color: #2b583c;
+    padding: 0.5vw;
+    text-align: center;
+    margin: 0;
+}
+
+@media only screen and (max-width: 600px) {
+    p {
+        font-size: 5vw;
+    }
+}

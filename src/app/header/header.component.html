@@ -1,0 +1,27 @@
+<header>
+  <div class="main-title">
+    <div class="logo-container">
+      <img class="logo" src="assets/logo3.png" alt="Logo">
+    </div>
+    <div class="main-text">
+      <h1>Bio Bolt</h1>
+      <h2>Ez csak természetes</h2>
+    </div>
+    <div class="contact-container">
+      Elérhetőségek: +36201345678
+    </div>
+  </div>
+
+  <nav>
+    <a mat-button routerLink="/home">Kezdőlap</a>
+    <a mat-button routerLink="/products">Termékek</a>
+    <!-- <a mat-button routerLink="/addproduct">Termékek hozzáadás</a> -->
+    <ng-container *ngIf="authService.isUserLoggedIn() | async; else loginButton">
+      <a mat-button routerLink="/home" (click)="logout()">Kijelentkezés</a>
+    </ng-container>
+    <ng-template #loginButton>
+      <a mat-button routerLink="/login">Bejelentkezés</a>
+    </ng-template>
+    <a mat-button routerLink="/cart">Kosár</a>
+  </nav>
+</header>

@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "my-bioshop"
+  },
+  "targets": {
+    "my-bioshop": {
+      "hosting": {
+        "my-bioshop": [
+          "my-bioshop"
+        ]
+      }
+    }
+  }
+}

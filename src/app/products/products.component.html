@@ -1,0 +1,20 @@
+<div class="container">
+  <div class="card-container">
+    <mat-card *ngFor="let product of products" class="card">
+      <!-- Ha van kép, akkor itt jelenítheted meg -->
+      <img mat-card-image [src]="product.pictureUrl" alt="Product Image">
+      <mat-card-content>
+        <h2>{{ product.name }}</h2>
+        <p>Ár: {{ product.price | priceFormat }}</p>
+      </mat-card-content>
+      <!-- Link a részletek oldalra, figyelj az id átadására! -->
+      <a [routerLink]="['/product-details', product.id]">Részletek</a>
+      <mat-card-actions>
+        <!-- Kosárba gomb -->
+        <button mat-button color="primary" (click)="addToCart(product)" matTooltip="Kosárba helyezés">Kosárba
+          <mat-icon class="kosar">add_shopping_cart</mat-icon>
+        </button>
+      </mat-card-actions>
+    </mat-card>
+  </div>
+</div>

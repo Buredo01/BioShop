@@ -1,0 +1,41 @@
+.add-form {
+    width: fit-content;
+    margin: 0 auto;
+    padding: 2vw 5vw;
+    background-color: #D4E4C2;
+    border-radius: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-top: 5vw;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+  }
+  
+  button[type="submit"] {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    background-color: #A7C890;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button[type="submit"]:hover {
+    background-color: #2b583c;
+  }
+  
+  /* Link formázása */
+  p a {
+    color: #2b583c;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  p a:hover {
+    color: #A7C890;
+  }
+  

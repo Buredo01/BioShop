@@ -1,0 +1,20 @@
+<div class="container">
+    <div class="card-container">
+        <ng-container *ngIf="(authService.isUserLoggedIn() | async) && (vankosar()); else ureskosar">
+            <mat-card *ngFor="let item of cartItemsWithTotalPrice" class="card">
+                <h1>{{ item.product.name }}</h1>
+                    <p>Mennyiség: {{ item.quantity }}</p>
+                    <p>Összesített ár: {{ item.totalPrice | priceFormat}}</p>
+                <mat-card-actions>
+                    <button mat-button color="warn" (click)="deleteProductFromCart(item.id)">Törlés</button>
+                </mat-card-actions>
+            </mat-card>
+            <button mat-button color="warn" (click)="order()" class="rendel">Megrendelés</button>
+        </ng-container>
+        <ng-template #ureskosar>
+            <mat-card class="card">
+               <h2>Üres kosár!</h2>
+            </mat-card>
+        </ng-template>
+    </div>
+</div>

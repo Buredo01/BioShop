@@ -1,0 +1,19 @@
+<form [formGroup]="addForm" (ngSubmit)="onSubmit()" class="add-form">
+    <mat-form-field>
+      <mat-label>Termék név:</mat-label>
+      <input matInput formControlName="name" placeholder="Írd be a termék neved">
+    </mat-form-field>
+    
+    <mat-form-field>
+      <mat-label>Ár:</mat-label>
+      <input matInput type="text" formControlName="price" placeholder="Írd be a termék árát">
+    </mat-form-field>
+    
+    <mat-form-field>
+      <mat-label>Leírás:</mat-label>
+      <input matInput type="text" formControlName="description" placeholder="Írd be a leírást">
+    </mat-form-field>
+
+    <button mat-raised-button color="primary" type="submit" (click)="openDialog()">Mentés</button>
+  </form>
+  

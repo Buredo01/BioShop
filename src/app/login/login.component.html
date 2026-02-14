@@ -1,0 +1,16 @@
+<span *ngIf="loading" class="load"><mat-spinner></mat-spinner></span>
+
+<form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="login-form">
+  <mat-form-field>
+    <mat-label>Email:</mat-label>
+    <input matInput formControlName="email" placeholder="Írd be az email címed">
+  </mat-form-field>
+  
+  <mat-form-field>
+    <mat-label>Jelszó:</mat-label>
+    <input matInput type="password" formControlName="password" placeholder="Írd be a jelszavad">
+  </mat-form-field>
+  
+  <button mat-button color="primary" type="submit">Bejelentkezés</button>
+  <p>Még nem vagy regisztrálva? <a routerLink="/registration">Regisztrálj most!</a></p>
+</form>
